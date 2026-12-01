@@ -18,7 +18,7 @@ RUN npm install --global "$(node --print 'require("./package.json").packageManag
 # its keys. A named volume mounted here copies this ownership when created.
 RUN mkdir /data
 
-FROM gcr.io/distroless/nodejs26-debian13:nonroot@sha256:ffa8a7545403036c94ec76674b5dbac2d425af2d679147cdf3e30180071487b7
+FROM gcr.io/distroless/nodejs26-debian13:nonroot@sha256:077050cf9333a4f9e51239fa2d51edb4cb1d31047eb23bfc428a2b33218ddb98
 
 WORKDIR /app
 
