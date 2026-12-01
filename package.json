@@ -29,12 +29,12 @@
     "zod": "4.6.7"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.8",
+    "@biomejs/biome": "2.6.9",
     "@stryker-mutator/core": "10.1.1",
     "@stryker-mutator/tap-runner": "10.1.1",
     "@types/koa": "3.0.3",
-    "@types/node": "26.6.6",
-    "@types/oidc-provider": "9.13.1",
+    "@types/node": "26.6.11",
+    "@types/oidc-provider": "9.15.0",
     "markdownlint-cli2": "0.24.2",
     "typescript": "7.0.2"
   }
