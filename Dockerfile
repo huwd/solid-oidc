@@ -4,7 +4,7 @@
 # them into a distroless image that has no shell or package manager.
 # Base images are pinned by digest; Dependabot proposes updates.
 
-FROM node:26.13.1-trixie-slim@sha256:e6bedef217677b276c591795e169840edd9096dbf13f29df8ef8d1856b8820bc AS dependencies
+FROM node:26.13.1-trixie-slim@sha256:abe7e5a82b61a8ef67b315b85497c9e65173387ccf2f4a029248184b8e020be5 AS dependencies
 
 WORKDIR /app
 
