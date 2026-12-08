@@ -37,7 +37,7 @@ jobs:
           # The pull request's base commit, to find the changed lines.
           fetch-depth: 0
       - uses: pnpm/action-setup@v6.1.1
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version-file: .node-version
           cache: pnpm
